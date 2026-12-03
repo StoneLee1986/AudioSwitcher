@@ -2,11 +2,32 @@
 
 A tiny native Win32 tray utility for switching Windows audio output devices with `Alt + key`.
 No .NET, no runtime, no installer — a single **354 KB** executable that idles at about **3.5 MB** of RAM.
+**All code in this repository was written by AI** (see [About AI development](#关于-ai-开发)).
 
 极小的 Windows 音频输出设备快速切换工具。纯 Win32 + GDI+ 手写，无运行时依赖，单文件可执行，
 常驻内存约 3.5 MB，全电脑只允许运行一个实例。
 
+> **本项目的代码由 AI 生成。** 详见下面的 [关于 AI 开发](#关于-ai-开发) 一节。
+
 ![界面截图](docs/screenshot.png)
+
+## 关于 AI 开发
+
+这个项目从头到尾是 AI 写的，这里如实说明，方便你判断是否愿意使用。
+
+- **最初的 WPF 版本**由通义千问（Qwen）生成，作者只提出需求。
+- **本仓库的 C++ Win32 重写版**由豆包（Doubao）AI 完成。起点只有一个编译好的 exe，
+  没有源码：先反编译还原出 30 个 C# 源文件，定位并修复全局单实例的缺陷，之后用 C++
+  从零重写、编译、逐项实测功能和内存占用。
+- **人的角色**是提需求、验收结果、决定取舍。比如在 WPF 优化、WinForms、NativeAOT + Win32
+  自绘、纯 C++ 几个方案里选了 C++，界面在完整版和精简版里选了精简版。
+
+所以：**这些代码不是人类写完再由 AI 补全的，是 AI 直接产出的**。过程中也踩过真实的坑
+（键盘钩子导致系统输入失效、`IPolicyConfig` 用错 IID 导致切换静默失败），这些在下面的
+技术要点里都有记录。
+
+源码完整公开，构建脚本可复现，不放心可以自己审一遍再编译。对 AI 生成的软件有顾虑的话，
+不用它是完全合理的选择。
 
 ## 特性
 
