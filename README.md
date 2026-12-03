@@ -58,7 +58,7 @@ No .NET, no runtime, no installer — a single **354 KB** executable that idles 
 需要 [MinGW-w64](https://www.mingw-w64.org/)（默认查找 `C:\mingw64\bin\g++.exe`，找不到则用 PATH 里的 `g++`）。
 
 ```powershell
-git clone https://github.com/<your-name>/AudioSwitcher.git
+git clone https://github.com/StoneLee1986/AudioSwitcher.git
 cd AudioSwitcher
 .\build.ps1
 ```
