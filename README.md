@@ -1,7 +1,7 @@
 # 音源切换 · AudioSwitcher
 
 A tiny native Win32 tray utility for switching Windows audio output devices with `Alt + key`.
-No .NET, no runtime, no installer — a single **354 KB** executable that idles at about **3.5 MB** of RAM.
+No .NET, no runtime, no installer — a single **~350 KB** executable that idles at about **3.5 MB** of RAM.
 **All code in this repository was written by AI** (see [About AI development](#关于-ai-开发)).
 
 极小的 Windows 音频输出设备快速切换工具。纯 Win32 + GDI+ 手写，无运行时依赖，单文件可执行，
@@ -56,7 +56,7 @@ No .NET, no runtime, no installer — a single **354 KB** executable that idles 
 
 | 指标 | 同类 WPF 实现 | 本项目 |
 |---|---|---|
-| 文件体积 | 71.6 MB | **354 KB** |
+| 文件体积 | 71.6 MB | **约 350 KB** |
 | 私有内存 | 122.3 MB | **约 3.5 MB** |
 | 工作集 | 268.2 MB | 21.5 MB |
 | 线程数 | 18 | 6 ~ 9 |
