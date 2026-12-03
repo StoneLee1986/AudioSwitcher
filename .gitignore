@@ -2,6 +2,7 @@
 build/
 *.o
 *.obj
+resources/*.o
 
 # 调试符号
 *.pdb

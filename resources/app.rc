@@ -1,0 +1,31 @@
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "LittlePufferfish"
+            VALUE "FileDescription", "音源切换 - Windows 音频输出设备快速切换"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "AudioSwitcher"
+            VALUE "LegalCopyright", "MIT License, 2026"
+            VALUE "OriginalFilename", "AudioSwitcher.exe"
+            VALUE "ProductName", "AudioSwitcher"
+            VALUE "ProductVersion", "1.0.0.0"
+            VALUE "Comments", "本程序代码由 AI 生成（豆包 Doubao）；最初的 WPF 版由通义千问 Qwen 生成。详见 README。"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
