@@ -1,5 +1,7 @@
 # 音源切换 · AudioSwitcher
 
+本篇文字说明也是由AI写的，一眼AI，哈哈
+
 A tiny native Win32 tray utility for switching Windows audio output devices with `Alt + key`.
 No .NET, no runtime, no installer — a single **~350 KB** executable that idles at about **3.5 MB** of RAM.
 **All code in this repository was written by AI** (see [About AI development](#关于-ai-开发)).
